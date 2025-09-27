@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Single Room",
+    "image": "https://picsum.photos/800/400?random=1",
+    "description": "A cozy single room with a comfortable bed, perfect for solo travelers.",
+    "price": 80
+  },
+  {
+    "id": 2,
+    "name": "Double Room",
+    "image": "https://picsum.photos/800/400?random=2",
+    "description": "Spacious double room with modern amenities and free WiFi.",
+    "price": 120
+  },
+  {
+    "id": 3,
+    "name": "Suite",
+    "image": "https://picsum.photos/800/400?random=3",
+    "description": "Luxury suite with sea view, private balcony, and premium services.",
+    "price": 200
+  }
+]
